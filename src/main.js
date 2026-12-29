@@ -18,6 +18,7 @@ import { renderFacilities } from "./sections/facilities.js";
 import { renderReviews } from "./sections/reviews.js";
 import { renderLocation } from "./sections/location.js";
 import { renderFooter } from "./sections/footer.js";
+import { renderBooking, setupBooking } from "./sections/booking.js";
 
 // Copy the config colors into CSS variables. Tailwind's primary / primary-dark /
 // accent utilities read these variables, so editing the config changes the
@@ -47,12 +48,8 @@ function render() {
       ${renderDoctor(config)}
       ${renderFacilities(config)}
       ${renderReviews(config)}
+      ${renderBooking(config)}
       ${renderLocation(config)}
-      
-      <!-- Phase 4 sections (Booking Form) will go here -->
-      <section class="py-12 text-center text-slate-400 bg-white border-t border-slate-100">
-        <p>Booking section coming in the next phase...</p>
-      </section>
     </main>
     ${renderFloatingButtons(config)}
     ${renderFooter(config)}
@@ -60,9 +57,7 @@ function render() {
 
   // Initialize interactive behaviors
   setupNavbar();
+  setupBooking(config);
 }
 
 render();
-
-
-
