@@ -9,6 +9,11 @@ import { renderNavbar, setupNavbar } from "./sections/navbar.js";
 import { renderHero } from "./sections/hero.js";
 import { renderFloatingButtons } from "./sections/floating-buttons.js";
 
+// Sections for Phase 2
+import { renderServices } from "./sections/services.js";
+import { renderDoctor } from "./sections/about.js";
+import { renderFacilities } from "./sections/facilities.js";
+
 // Copy the config colors into CSS variables. Tailwind's primary / primary-dark /
 // accent utilities read these variables, so editing the config changes the
 // colors of the whole site.
@@ -25,7 +30,7 @@ applyTheme(config.theme);
 // already shows the clinic name.
 document.title = config.seo.title;
 
-// Render Phase 1 sections
+// Render sections
 const app = document.getElementById("app");
 
 function render() {
@@ -33,9 +38,13 @@ function render() {
     ${renderNavbar(config)}
     <main id="top">
       ${renderHero(config)}
-      <!-- Phase 2 sections will go here -->
-      <section class="py-24 text-center text-slate-400">
-        <p>Other sections coming in later phases...</p>
+      ${renderServices(config)}
+      ${renderDoctor(config)}
+      ${renderFacilities(config)}
+      
+      <!-- Phase 3 & 4 sections will go here -->
+      <section class="py-24 text-center text-slate-400 bg-white">
+        <p>Booking and contact sections coming in later phases...</p>
       </section>
     </main>
     ${renderFloatingButtons(config)}
@@ -47,4 +56,5 @@ function render() {
 }
 
 render();
+
 
