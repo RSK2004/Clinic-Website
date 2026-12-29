@@ -7,7 +7,7 @@ export function renderFacilities(config) {
   const items = config.facilities
     .map(
       (item) => `
-      <div class="flex gap-4 rounded-2xl border border-transparent bg-white p-6 transition-all duration-300 hover:border-slate-100 hover:shadow-sm">
+      <div class="flex gap-4 rounded-2xl border border-transparent bg-white p-6 transition-all duration-300 hover:border-slate-100 hover:shadow-sm reveal">
         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
           ${icon(item.icon, "h-6 w-6")}
         </div>

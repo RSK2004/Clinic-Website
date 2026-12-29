@@ -18,6 +18,7 @@ import { renderFacilities } from "./sections/facilities.js";
 import { renderReviews } from "./sections/reviews.js";
 import { renderLocation } from "./sections/location.js";
 import { renderFooter } from "./sections/footer.js";
+import "./scroll-reveal.js";  // Import scroll reveal script
 import { renderBooking, setupBooking } from "./sections/booking.js";
 
 // Copy the config colors into CSS variables. Tailwind's primary / primary-dark /

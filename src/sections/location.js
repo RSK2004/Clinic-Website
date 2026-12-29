@@ -10,7 +10,7 @@ export function renderLocation(config) {
   const timingRows = timings
     .map(
       (t) => `
-      <div class="flex items-center justify-between border-b border-slate-100 py-3 text-sm">
+      <div class="flex items-center justify-between border-b border-slate-100 py-3 text-sm reveal">
         <span class="font-medium text-slate-700">${escapeHtml(t.days)}</span>
         <span class="font-semibold text-slate-900">${escapeHtml(t.hours)}</span>
       </div>

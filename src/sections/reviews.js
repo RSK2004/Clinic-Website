@@ -12,7 +12,7 @@ export function renderReviews(config) {
       }).join("");
 
       return `
-        <div class="flex flex-col justify-between rounded-2xl border border-slate-100 bg-white p-8 shadow-sm transition-all duration-300 hover:shadow-md">
+        <div class="flex flex-col justify-between rounded-2xl border border-slate-100 bg-white p-8 shadow-sm transition-all duration-300 hover:shadow-md reveal">
           <div>
             <div class="mb-4 flex items-center gap-1">
               ${stars}

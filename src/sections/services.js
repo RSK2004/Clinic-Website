@@ -7,7 +7,7 @@ export function renderServices(config) {
   const cards = config.services
     .map(
       (service) => `
-      <div class="group relative flex flex-col rounded-2xl border border-slate-100 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
+      <div class="group relative flex flex-col rounded-2xl border border-slate-100 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md reveal">
         <div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-white">
           ${icon(service.icon, "h-6 w-6")}
         </div>

@@ -18,7 +18,7 @@ export function renderDoctor(config) {
     .join("");
 
   return `
-    <section id="doctor" class="bg-white py-16 md:py-24">
+    <section id="doctor" class="bg-white py-16 md:py-24 reveal">
       <div class="mx-auto max-w-6xl px-4">
         <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <!-- Photo Column -->
