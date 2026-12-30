@@ -28,7 +28,7 @@ export function renderReviews(config) {
     .join("");
 
   return `
-    <section id="reviews" class="bg-white py-16 md:py-24">
+    <section id="reviews" class="scroll-mt-20 bg-white py-16 md:py-20 reveal">
       <div class="mx-auto max-w-6xl px-4">
         <div class="mb-12 text-center md:mb-16">
           <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Patient Reviews</h2>

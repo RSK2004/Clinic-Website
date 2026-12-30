@@ -23,7 +23,7 @@ export function renderHero(config) {
     .join("");
 
   return `
-    <section id="hero" class="relative overflow-hidden bg-white pb-16 pt-8 md:pb-24 md:pt-16">
+    <section id="hero" class="relative overflow-hidden bg-white py-12 md:py-20">
       <div class="mx-auto max-w-6xl px-4">
         <div class="grid items-center gap-12 lg:grid-cols-2">
           <!-- Text column -->
@@ -39,7 +39,7 @@ export function renderHero(config) {
             </p>
 
             <div class="mt-10 flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
-              <a href="#contact" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-accent px-8 py-3 text-lg font-bold text-slate-900 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark sm:w-auto">
+              <a href="#book" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-accent px-8 py-3 text-lg font-bold text-slate-900 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark sm:w-auto">
                 Book Appointment
               </a>
               <a href="${getTelUrl(config.contact.whatsapp)}" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl border-2 border-slate-200 bg-white px-8 py-3 text-lg font-semibold text-slate-700 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark sm:w-auto">

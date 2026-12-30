@@ -5,7 +5,7 @@ export function getWhatsappUrl(number, message = "") {
   const base = "https://wa.me/";
   const cleanNumber = number.replace(/\D/g, "");
   const encodedMessage = encodeURIComponent(message);
-  return message ? `${base}${cleanNumber}?text=${encodedMessage}` : `${base}${cleanNumber}`;
+  return `https://wa.me/${cleanNumber}?text=${encodedMessage}`;
 }
 
 export function getTelUrl(number) {

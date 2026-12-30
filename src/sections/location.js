@@ -19,7 +19,7 @@ export function renderLocation(config) {
     .join("");
 
   return `
-    <section id="contact" class="bg-slate-50 py-16 md:py-24">
+    <section id="contact" class="scroll-mt-24 bg-slate-50 pb-0 pt-0 md:pb-30 md:pt-20 py-80 md:py-80">
       <div class="mx-auto max-w-6xl px-4">
         <div class="mb-12 text-center md:mb-16">
           <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Location & Timings</h2>

@@ -32,9 +32,9 @@ export default {
   contact: {
     // WhatsApp number: digits only, country code first, no + or spaces.
     // PLACEHOLDER number — replace with the clinic's real WhatsApp number.
-    whatsapp: "919876543210",
-    phoneDisplay: "+91 98765 43210", // PLACEHOLDER
-    email: "hello@smiledentalcare.example", // PLACEHOLDER (.example is a reserved demo domain)
+    whatsapp: "919150565974",
+    phoneDisplay: "+91 91505 65974", // PLACEHOLDER
+    email: "rahulskaushik2004@gmail.com", // PLACEHOLDER (.example is a reserved demo domain)
     address: "No. 12, 1st Main Road, Anna Nagar, Chennai, Tamil Nadu 600040", // PLACEHOLDER
     // Google Maps embed URL (must end in output=embed) for the Location section.
     mapEmbedUrl:

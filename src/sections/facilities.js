@@ -21,7 +21,7 @@ export function renderFacilities(config) {
     .join("");
 
   return `
-    <section id="facilities" class="bg-slate-50 py-16 md:py-24">
+    <section id="facilities" class="scroll-mt-12 bg-slate-50 py-12 md:py-16 reveal">
       <div class="mx-auto max-w-6xl px-4">
         <div class="mb-12 text-center md:mb-16">
           <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Why Choose Our Clinic?</h2>

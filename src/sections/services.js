@@ -19,7 +19,7 @@ export function renderServices(config) {
     .join("");
 
   return `
-    <section id="services" class="bg-slate-50 py-16 md:py-24">
+    <section id="services" class="scroll-mt-20 bg-slate-50 py-16 md:scroll-mt-24 md:py-24">
       <div class="mx-auto max-w-6xl px-4">
         <div class="mb-12 text-center md:mb-16">
           <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Our Dental Services</h2>

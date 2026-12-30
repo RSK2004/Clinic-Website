@@ -1,3 +1,4 @@
+
 // Navbar: sticky header with clinic name, anchor links, a "Book Appointment"
 // button, and a hamburger menu on mobile. The toggle behavior lives in
 // setupNavbar() further down so the HTML string stays easy to read.
@@ -36,7 +37,7 @@ export function renderNavbar(config) {
         <!-- Desktop links and main CTA -->
         <div class="hidden items-center gap-1 lg:flex">
           ${links}
-          <a href="#contact" class="ml-3 inline-flex min-h-11 items-center justify-center rounded-xl bg-accent px-5 font-semibold text-slate-900 shadow-sm transition hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark">
+          <a href="#book" class="ml-3 inline-flex min-h-11 items-center justify-center rounded-xl bg-accent px-5 font-semibold text-slate-900 shadow-sm transition hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark">
             Book Appointment
           </a>
         </div>
@@ -59,7 +60,7 @@ export function renderNavbar(config) {
       <div id="mobile-menu" class="hidden border-t border-slate-200 lg:hidden" data-mobile-menu>
         <nav aria-label="Mobile navigation" class="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3">
           ${mobileLinks}
-          <a href="#contact" data-nav-link class="mt-2 inline-flex min-h-11 items-center justify-center rounded-xl bg-accent px-5 font-semibold text-slate-900 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark">
+          <a href="#book" data-nav-link class="mt-2 inline-flex min-h-11 items-center justify-center rounded-xl bg-accent px-5 font-semibold text-slate-900 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark">
             Book Appointment
           </a>
         </nav>
