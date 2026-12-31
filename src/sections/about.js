@@ -9,7 +9,7 @@ export function renderDoctor(config) {
   const statItems = stats
     .map(
       (s) => `
-      <div class="flex flex-col border-l-2 border-primary/20 pl-4">
+      <div class="flex w-[calc(50%-1rem)] flex-col items-center border-t-2 border-primary/20 pt-3 sm:w-[calc(33.33%-1.5rem)]">
         <span class="text-2xl font-bold text-primary md:text-3xl">${escapeHtml(s.value)}</span>
         <span class="text-sm font-medium text-slate-500 uppercase tracking-wider">${escapeHtml(s.label)}</span>
       </div>
@@ -39,7 +39,7 @@ export function renderDoctor(config) {
           </div>
 
           <!-- Content Column -->
-          <div class="order-1 lg:order-2">
+          <div class="order-1 text-center lg:order-2">
             <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Meet Your Dentist</h2>
             <div class="mt-6">
               <h3 class="text-2xl font-bold text-primary">${escapeHtml(doctor.name)}</h3>
@@ -51,7 +51,7 @@ export function renderDoctor(config) {
               ${escapeHtml(doctor.bio)}
             </p>
 
-            <div class="mt-10 grid grid-cols-2 gap-8 sm:grid-cols-3">
+            <div class="mt-10 flex flex-wrap justify-center gap-8">
               ${statItems}
             </div>
           </div>
