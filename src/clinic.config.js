@@ -32,7 +32,7 @@ export default {
   contact: {
     // WhatsApp number: digits only, country code first, no + or spaces.
     // PLACEHOLDER number — replace with the clinic's real WhatsApp number.
-    whatsapp: "9789037308",
+    whatsapp: "919789037308",
     phoneDisplay: "+91 97890 37308", // PLACEHOLDER
     email: "", // PLACEHOLDER (.example is a reserved demo domain)
     address: "MS DENTAL CLINIC, 3/347, Nookampalayam Rd, above NEW IYANGAR BAKERY & SWEETS, opposite to west gate of Advent Christian Church, Perumbakkam, Tamil Nadu 600100", // PLACEHOLDER
