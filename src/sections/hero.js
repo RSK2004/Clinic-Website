@@ -38,7 +38,7 @@ export function renderHero(config) {
               ${escapeHtml(config.shortDescription)}
             </p>
 
-            <div class="mt-10 flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
+            <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a href="#book" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-accent px-8 py-3 text-lg font-bold text-slate-900 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark sm:w-auto">
                 Book Appointment
               </a>
