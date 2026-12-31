@@ -39,7 +39,7 @@ export function renderDoctor(config) {
           </div>
 
           <!-- Content Column -->
-          <div class="order-1 lg:order-2 -translate-y-4">
+          <div class="order-1 lg:order-2">
             <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Meet Your Dentist</h2>
             <div class="mt-6">
               <h3 class="text-2xl font-bold text-primary">${escapeHtml(doctor.name)}</h3>

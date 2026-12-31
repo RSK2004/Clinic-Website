@@ -27,7 +27,7 @@ export function renderHero(config) {
       <div class="mx-auto max-w-6xl px-4">
         <div class="grid items-center gap-12 lg:grid-cols-2">
           <!-- Text column -->
-          <div class="relative z-10 -translate-y-10 text-center lg:text-left">
+          <div class="relative z-10 text-center lg:text-left">
             <h1 class="text-4xl font-bold tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
               ${escapeHtml(config.name)}
             </h1>
