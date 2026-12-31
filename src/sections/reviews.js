@@ -8,7 +8,7 @@ export function renderReviews(config) {
     .map((review) => {
       const stars = Array.from({ length: 5 }, (_, i) => {
         const filled = i < review.rating;
-        return `<span class="${filled ? "text-amber-500" : "text-slate-200"}">${icon("star", "h-5 w-5")}</span>`;
+        return `<span class="${filled ? "text-amber-500" : "text-slate-200"}">${icon("star", "h-5 w-5 fill-current")}</span>`;
       }).join("");
 
       return `
@@ -19,7 +19,7 @@ export function renderReviews(config) {
             </div>
             <p class="text-slate-600 leading-relaxed italic">"${escapeHtml(review.text)}"</p>
           </div>
-          <div class="mt-6 border-t border-slate-100 pt-4">
+          <div class="mt-6 border-t border-slate-500 pt-4">
             <p class="font-bold text-slate-900">${escapeHtml(review.name)}</p>
           </div>
         </div>

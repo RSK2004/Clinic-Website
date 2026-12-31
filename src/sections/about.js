@@ -24,14 +24,14 @@ export function renderDoctor(config) {
           <!-- Photo Column -->
           <div class="order-2 lg:order-1">
             <div class="relative">
-              <div class="absolute -bottom-6 -right-6 -z-10 h-full w-full rounded-3xl bg-slate-100"></div>
-              <div class="overflow-hidden rounded-3xl shadow-lg ring-1 ring-slate-200">
+              <div class="absolute -bottom-6 -right-6 -z-10 h-full w-full rounded-3xl bg-slate-400"></div>
+              <div class="overflow-hidden rounded-3xl shadow-lg ring-1 ring-slate-400">
                 <img
                   src="${doctor.photo}"
                   alt="${escapeHtml(doctor.name)}"
                   width="600"
                   height="800"
-                  class="h-full w-full object-cover aspect-[3/4]"
+                  class="h-full w-full object-contain aspect-[3/4] bg-slate-100"
                   loading="lazy"
                 />
               </div>
@@ -39,7 +39,7 @@ export function renderDoctor(config) {
           </div>
 
           <!-- Content Column -->
-          <div class="order-1 lg:order-2">
+          <div class="order-1 lg:order-2 -translate-y-4">
             <h2 class="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Meet Your Dentist</h2>
             <div class="mt-6">
               <h3 class="text-2xl font-bold text-primary">${escapeHtml(doctor.name)}</h3>

@@ -3,6 +3,10 @@
 // Icons are imported from the "lucide" package. Vite treeshakes the bundle
 // so only the icons we import here are included in the final build.
 import {
+  Ear,
+  Activity,
+  Heart,
+  Brain,
   Menu,
   X,
   Phone,
@@ -26,8 +30,12 @@ import {
 } from "lucide";
 
 const ICONS = {
+  ear: Ear,
+  activity: Activity,
   menu: Menu,
   x: X,
+  heart: Heart,
+  brain: Brain,
   phone: Phone,
   "message-circle": MessageCircle,
   "calendar-check": CalendarCheck,

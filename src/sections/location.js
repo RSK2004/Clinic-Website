@@ -93,7 +93,7 @@ export function renderLocation(config) {
             <div class="mt-8 rounded-2xl bg-primary/5 p-6 border border-primary/10">
               <h4 class="font-bold text-primary">Planning a visit?</h4>
               <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-                We recommend requesting an appointment in advance via WhatsApp so we can keep your waiting time to a minimum.
+                We recommend requesting an appointment in advance via our website so we can keep your waiting time to a minimum.
               </p>
             </div>
           </div>

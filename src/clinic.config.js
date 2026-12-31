@@ -10,20 +10,20 @@ export default {
   // ---------------------------------------------------------------
   // Clinic identity
   // ---------------------------------------------------------------
-  name: "Smile Dental Care",
-  tagline: "Gentle, clear dental care for the whole family.",
+  name: "M.S Dental Clinic",
+  tagline: "Smile, Eat and Live Better.",
   shortDescription:
-    "A neighbourhood dental clinic in Chennai offering checkups, cleanings and everyday dental care in a calm, clean setting.",
-
+    "At M.S Dental Clinic, we offer comprehensive dental implant solutions to restore missing teeth, improve chewing ability and help you regain confidence. With 13+ years of dental expertise, we focus on personalised treatment planning, modern dental techniques and strict sterilisation protocols.",
+  heroImage: "/images/clinic.png",
   // ---------------------------------------------------------------
   // Doctor / About
   // ---------------------------------------------------------------
   doctor: {
-    name: "Dr. Aarthi Ramesh", // PLACEHOLDER name
-    qualification: "BDS, MDS (Conservative Dentistry and Endodontics)", // PLACEHOLDER
-    experience: "12+ years of clinical experience", // PLACEHOLDER
-    bio: "Dr. Aarthi Ramesh practises general and restorative dentistry with a focus on preventive care and saving natural teeth. She explains each treatment option in plain language before any decision is made.",
-    photo: "/images/doctor.webp", // swap with the real photo (WebP)
+    name: "Dr. Suresh", // PLACEHOLDER name
+    qualification: "Dental Surgeon & Implantologist", // PLACEHOLDER
+    experience: "13+ years of clinical experience", // PLACEHOLDER
+    bio: "Dr. Suresh is a Dental Surgeon and Implantologist at M.S Dental Clinic, Perumbakkam. He focuses on dental implant treatments, tooth replacement and personalised dental care.",
+    photo: "/images/suresh.png", // swap with the real photo (WebP)
   },
 
   // ---------------------------------------------------------------
@@ -32,15 +32,15 @@ export default {
   contact: {
     // WhatsApp number: digits only, country code first, no + or spaces.
     // PLACEHOLDER number — replace with the clinic's real WhatsApp number.
-    whatsapp: "919150565974",
-    phoneDisplay: "+91 91505 65974", // PLACEHOLDER
-    email: "rahulskaushik2004@gmail.com", // PLACEHOLDER (.example is a reserved demo domain)
-    address: "No. 12, 1st Main Road, Anna Nagar, Chennai, Tamil Nadu 600040", // PLACEHOLDER
+    whatsapp: "9789037308",
+    phoneDisplay: "+91 97890 37308", // PLACEHOLDER
+    email: "", // PLACEHOLDER (.example is a reserved demo domain)
+    address: "MS DENTAL CLINIC, 3/347, Nookampalayam Rd, above NEW IYANGAR BAKERY & SWEETS, opposite to west gate of Advent Christian Church, Perumbakkam, Tamil Nadu 600100", // PLACEHOLDER
     // Google Maps embed URL (must end in output=embed) for the Location section.
     mapEmbedUrl:
-      "https://www.google.com/maps?q=Anna+Nagar,+Chennai,+Tamil+Nadu&output=embed",
+      "https://www.google.com/maps?q=M.S+Dental+Clinic+Nookampalayam+Main+Road+Perumbakkam+Chennai&output=embed",
     // Normal Google Maps link for the "Get Directions" button.
-    mapLink: "https://www.google.com/maps/search/?api=1&query=Anna+Nagar+Chennai",
+    mapLink: "https://www.google.com/maps/place/MS+DENTAL+CLINIC/@12.9068347,80.1996619,17z/data=!4m12!1m5!3m4!1s0x3a525c0feb8e45ab:0x4301b738ddd66d2e!2sMS+DENTAL+CLINIC!11m1!2e1!3m5!1s0x3a525c0feb8e45ab:0x4301b738ddd66d2e!8m2!3d12.9068347!4d80.1996619!16s%2Fg%2F11cjj2f6n_?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
   },
 
   // ---------------------------------------------------------------
@@ -48,39 +48,40 @@ export default {
   // ---------------------------------------------------------------
   // Shown in the timings table. Keep this in sync with openTime/closeTime.
   timings: [
-    { days: "Monday – Saturday", hours: "10:00 AM – 8:00 PM" },
-    { days: "Sunday", hours: "Closed" },
+    { days: "Monday – Sunday", hours: "9:00 AM – 10:00 PM" },
+    { days: "Sunday", hours: "Open" },
+
   ],
   // Days the clinic is closed. Used to block dates in the booking form.
   // Use full English day names: "Sunday", "Monday", ...
   closedDays: ["Sunday"],
   // Booking slot settings. Times are 24-hour "HH:MM".
   slotMinutes: 30,
-  openTime: "10:00",
-  closeTime: "20:00",
+  openTime: "9:00",
+  closeTime: "22:00",
 
   // ---------------------------------------------------------------
   // Services (6 items). `icon` is a Lucide icon name in kebab-case.
   // ---------------------------------------------------------------
   services: [
     {
-      title: "General Checkup",
-      description: "A routine examination to check teeth, gums and overall oral health.",
-      icon: "stethoscope",
+      title: "Dental Implants",
+      description: "Replace missing teeth with dental implants designed to restore your smile, comfort and chewing ability.",
+      icon: "heart",
     },
     {
-      title: "Teeth Cleaning",
-      description: "Professional scaling and polishing to remove plaque and stains.",
-      icon: "sparkles",
+      title: "Vertigo Assessment",
+      description: "Assessment of dizziness and balance problems to help identify possible causes and guide further care.",
+      icon: "brain",
     },
     {
-      title: "Tooth Pain Relief",
-      description: "Diagnosis and treatment for toothache, sensitivity and cavities.",
-      icon: "shield-plus",
+      title: "Hearing Aids",
+      description: "Hearing support solutions to improve everyday communication and make listening more comfortable.",
+      icon: "ear",
     },
     {
       title: "Root Canal Treatment",
-      description: "Care for infected or deeply decayed teeth to help save them.",
+      description: "Treat infected or damaged teeth to relieve discomfort and help preserve your natural teeth.",
       icon: "syringe",
     },
     {
@@ -89,7 +90,7 @@ export default {
       icon: "smile",
     },
     {
-      title: "Kids' Dentistry",
+      title: "Children's Dental Care",
       description: "Child-friendly checkups and preventive care in a calm setting.",
       icon: "baby",
     },
@@ -136,9 +137,9 @@ export default {
   // "XX" makes the placeholder obvious so it is not mistaken for a fact.
   // ---------------------------------------------------------------
   stats: [
-    { value: "XX+", label: "Years of experience" },
-    { value: "XX,000+", label: "Patients treated" },
-    { value: "X.X", label: "Google rating" },
+    { value: "13+", label: "Years of experience" },
+    { value: "24/7🕛", label: "Dental assistance" },
+    { value: "4.9⭐", label: "Google rating" },
   ],
 
   // ---------------------------------------------------------------
@@ -147,18 +148,18 @@ export default {
   // ---------------------------------------------------------------
   reviews: [
     {
-      name: "Placeholder Patient 1",
-      text: "[Placeholder] Replace this with a real review shared with permission.",
+      name: "Balamurugan Monohar",
+      text: "Root Canal - We were travelling back to Germany and my wife needed a root canal and a dental filling. She was very nervous and anxious about the pain, but honestly, the whole experience went much better than we expected. The doctor performed the treatment so gently that she didn't experience any pain or discomfort. He was very patient, explained everything clearly before the procedure, and made sure we were comfortable throughout. I also liked that he suggested a treatment plan based on the patient's individual needs. Really happy with the experience and grateful for the care he provided. Would definitely recommend him to anyone looking for a good, caring and trustworthy dentist!",
       rating: 5,
     },
     {
-      name: "Placeholder Patient 2",
-      text: "[Placeholder] Replace this with a real review shared with permission.",
+      name: "Santhosh Kumar",
+      text: "Good environment, equipped with latest dental equipments",
       rating: 5,
     },
     {
-      name: "Placeholder Patient 3",
-      text: "[Placeholder] Replace this with a real review shared with permission.",
+      name: "Sankar S",
+      text: "Friendly Doctor - We have been visiting this clinic for more than 2 years whenever we have any teeth related issues. The doctor is very helpful and knowledgeable. He explains the complete issue , explains us possible options. Some of the services we availed - fillings, RCT treatments, complex wisdom tooth removal. I also observed that they invite specialist doctors, which is very important now a days. The best part is he is reachable via phone , responding to messages at the earliest possible. They also use good software and keep track of our treatments and the amazing part is they retrieve it in seconds and understand our new issue , easily relating to old history etc. As a IT person, I like the way they are storing and retrieving the data 😊",
       rating: 4,
     },
   ],
@@ -167,12 +168,14 @@ export default {
   // Booking form: "Reason for visit" dropdown options
   // ---------------------------------------------------------------
   consultReasons: [
-    "General checkup",
-    "Tooth pain",
+    "Tooth/Teeth pain",
+    "Missing tooth/teeth",
+    "Teeth Straightening",
     "Cleaning",
-    "Root canal",
-    "Braces / aligners",
-    "Other",
+    "Hearing problem",
+    "Dizziness or Balance problems",
+    "Child checkup",
+    "Other"
   ],
 
   // ---------------------------------------------------------------
@@ -188,11 +191,10 @@ export default {
   // SEO and meta
   // ---------------------------------------------------------------
   seo: {
-    title: "Smile Dental Care | Dental Clinic in Anna Nagar, Chennai",
+    title: "M.S Dental Clinic | Dental Clinic in Perumbakkam, Chennai",
     description:
-      "Smile Dental Care in Anna Nagar, Chennai offers checkups, teeth cleaning, root canal treatment, braces and kids' dentistry. Request an appointment on WhatsApp.",
-    city: "Chennai",
-    area: "Anna Nagar",
+      "At M.S Dental Clinic, we offer comprehensive dental implant solutions to restore missing teeth, improve chewing ability and help you regain confidence. With 13+ years of dental expertise, we focus on personalised treatment planning, modern dental techniques and strict sterilisation protocols.",
+    area: "Perumbakkam",
     // Demo build: keep search engines from indexing the template.
     // Set to false for the real clinic website.
     noindex: true,

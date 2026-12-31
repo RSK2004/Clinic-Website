@@ -27,7 +27,7 @@ export function renderHero(config) {
       <div class="mx-auto max-w-6xl px-4">
         <div class="grid items-center gap-12 lg:grid-cols-2">
           <!-- Text column -->
-          <div class="relative z-10 text-center lg:text-left">
+          <div class="relative z-10 -translate-y-10 text-center lg:text-left">
             <h1 class="text-4xl font-bold tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
               ${escapeHtml(config.name)}
             </h1>
@@ -58,13 +58,13 @@ export function renderHero(config) {
             <div class="absolute -right-20 -top-20 -z-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"></div>
             <div class="absolute -bottom-20 -left-20 -z-10 h-64 w-64 rounded-full bg-accent/10 blur-3xl"></div>
             
-            <div class="aspect-4/3 overflow-hidden rounded-3xl shadow-xl ring-1 ring-slate-200">
+            <div class="aspect-4/5 overflow-hidden rounded-3xl shadow-xl ring-1 ring-slate-400">
               <img
-                src="${config.doctor.photo}"
+                src="${config.heroImage}"
                 alt="Smiling dentist"
                 width="800"
                 height="600"
-                class="h-full w-full object-cover"
+                class="h-full w-full object-contain bg-slate-50"
                 priority="true"
               />
             </div>
